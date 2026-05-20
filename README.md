@@ -180,7 +180,7 @@ FASE 3 — Back-End 🔜                 FASE 4 — Mercado 🔜
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-kauan841-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kauan841)
-[![Instagram](https://img.shields.io/badge/Instagram-kaua__n2503-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kaua_n2503)
+
 
 <br/>
 
