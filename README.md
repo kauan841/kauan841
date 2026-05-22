@@ -17,7 +17,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&pause=9999&color=888888&center=true&vCenter=true&width=600&lines=📍+Mogi+das+Cruzes%2C+SP+•+Estudando+Python+desde+os+15+anos" />
+
 
 </div>
 
