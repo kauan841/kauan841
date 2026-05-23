@@ -85,7 +85,7 @@ print(eu.missão())
 
 | | Projeto | O que faz | Destaque | Nível |
 |--|---------|-----------|----------|-------|
-| 💾 | [**Sistema CRUD de Usuários**](https://github.com/kauan841/sistema-usuarios-crud-python) | CRUD completo: criar, ler, atualizar e remover usuários | Simulação real de back-end via terminal | 🔴 Avançado |
+| 💾 | [**CRUDcore**](https://github.com/kauan841/sistema-usuarios-crud-python) | CRUD completo: cadastrar, listar, buscar, atualizar e remover usuários diretamente pelo terminal, além de possuir sistema de login e validações de entrada. | Simulação real de back-end via terminal | 🔴 Avançado |
 | 🔐 | [**Sistema de Login com Dicionários**](https://github.com/kauan841/login-dict-system) 🆕 | Autenticação com cadastro e login de usuários via terminal | `dict` + `try/except` + bloqueio de duplicados + menu interativo | 🟠 Intermediário |
 | 🔐 | [CPF Validator](https://github.com/kauan841/python-journey/tree/main/mini-projeto_py) | Valida CPF com algoritmo da Receita Federal | Implementado do zero, sem bibliotecas | 🟠 Intermediário |
 | 🏦 | [**Sistema Bancário**](https://github.com/kauan841/python-journey/blob/main/mini-projeto_py/sistema-bancario-simples.py) | Depósito, saque e saldo via terminal | `try/except` + validação de entradas | 🟠 Intermediário |
