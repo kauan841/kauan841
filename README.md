@@ -2,78 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Kauan%20Moreas&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=38&desc=🐍%20Python%20•%20🔥%2016%20anos%20•%20🚀%20Futuro%20Back-End%20Dev&descAlignY=58&descAlign=50&stroke=ffffff&strokeWidth=2" />
 
-<br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=24&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Hey!+Eu+sou+o+Kauan+👋;16+anos+e+já+codando+de+verdade+🔥;Transformando+lógica+em+código+todos+os+dias;Cada+commit+é+uma+vitória+⚡;Algoritmo+da+Receita+Federal+aos+15+anos+😎;Futuro+Dev+Back-End+em+construção+🚀;python+%3E%3D+paixão+🐍)](https://git.io/typing-svg)
-
-<br/>
-
-<a href="https://github.com/kauan841">
-  <img src="https://komarev.com/ghpvc/?username=kauan841&label=👁️+Visitantes&color=0e75b6&style=for-the-badge" />
-</a>
-<img src="https://img.shields.io/badge/🎂+Idade-16%20anos-blueviolet?style=for-the-badge" />
-<img src="https://img.shields.io/badge/⚡+Status-Codando%20agora-brightgreen?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🇧🇷+Local-Mogi%20das%20Cruzes-blue?style=for-the-badge" />
-
-<br/><br/>
-
-
-
-</div>
-
----
-
-<img align="right" alt="coding" width="400" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" />
-
-## 🧠 `kauan.py`
-
-```python
-class Kauan:
-    def __init__(self):
-        self.nome         = "Kauan Moreas"
-        self.idade        = 16  # 🎂 aniversário em abril
-        self.cidade       = "Mogi das Cruzes, SP 🇧🇷"
-        self.objetivo     = "Desenvolvedor Back-End 🚀"
-        self.atualmente   = ["Python", "Git", "Lógica"]
-        self.próximo_nível= ["Flask", "PostgreSQL", "APIs REST"]
-        self.superpoder   = "Transformar lógica em código 🔥"
-        self.segredo      = "Sou o Homem-Aranha 🕷️ (não conta)"
-
-    def missão(self):
-        return (
-            "Comecei a programar aos 15 anos\n"
-            "e desde o primeiro dia soube:\n"
-            "isso é o que eu quero pra minha vida. 🚀"
-        )
-
-eu = Kauan()
-print(eu.missão())
-```
-
-<br clear="right"/>
-
----
-
-## ⚡ Arsenal Técnico
-
-<div align="center">
-
-### 🔥 Usando agora
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-
-### 🎯 Desbloqueando em breve
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 </div>
 
@@ -126,6 +55,35 @@ FASE 3 — Back-End 🔜                 FASE 4 — Mercado 🔜
 </pre>
 </div>
 
+## 🧠 `kauan.py`
+
+```python
+class Kauan:
+    def __init__(self):
+        self.nome         = "Kauan Moreas"
+        self.idade        = 16  # 🎂 aniversário em abril
+        self.cidade       = "Mogi das Cruzes, SP 🇧🇷"
+        self.objetivo     = "Desenvolvedor Back-End 🚀"
+        self.atualmente   = ["Python", "Git", "Lógica"]
+        self.próximo_nível= ["Flask", "PostgreSQL", "APIs REST"]
+        self.superpoder   = "Transformar lógica em código 🔥"
+        self.segredo      = "Sou o Homem-Aranha 🕷️ (não conta)"
+
+    def missão(self):
+        return (
+            "Comecei a programar aos 15 anos\n"
+            "e desde o primeiro dia soube:\n"
+            "isso é o que eu quero pra minha vida. 🚀"
+        )
+
+eu = Kauan()
+print(eu.missão())
+```
+
+<br clear="right"/>
+
+
+
 ---
 
 ## 📊 GitHub em tempo real
@@ -174,11 +132,6 @@ FASE 3 — Back-End 🔜                 FASE 4 — Mercado 🔜
 
 ---
 
-## 📬 Bora trocar ideia?
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-kauan841-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kauan841)
 
 
 <br/>
