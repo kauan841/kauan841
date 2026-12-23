@@ -136,7 +136,7 @@ print(eu.missão())
 
 <br/>
 
-**Se meu perfil te inspirou de alguma forma — deixa uma ⭐ em algum repositório, isso significa muito! 🙏🙏**
+**Se meu perfil te inspirou de alguma forma — deixa uma ⭐ em algum repositório, isso significa muito! 🙏👍💻**
 
 <br/>
 
